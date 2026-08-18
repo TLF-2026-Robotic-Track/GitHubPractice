@@ -1,5 +1,5 @@
 # Exercise
-
+I changed it yay
 ## Basic
 Hi! Your task is simple: clone this repository and beat me
 in fair tic-tac-toe game. You're `x`, make your move and 
